@@ -11,7 +11,7 @@
   --ink:#1f2a37; --muted:#5b6673; --line:#e3e8ee; --bg:#f5f7fa; --white:#fff;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 section[id],h3[id],div[id]{scroll-margin-top:96px}
 body{font-family:"Noto Sans KR","Montserrat",system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
 a{color:inherit;text-decoration:none}
@@ -78,7 +78,7 @@ nav.main .sub a:hover{background:var(--bg);color:var(--navy)}
 section.block{padding:70px 0}
 section.block.alt{background:var(--bg)}
 .sec-title{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:28px;gap:16px;flex-wrap:wrap}
-.sec-title h2{font-size:28px;color:var(--navy);font-weight:700;position:relative;padding-left:16px}
+.sec-title h2{font-size:28px;color:var(--navy);font-weight:700;position:relative;padding-left:16px;white-space:nowrap;flex:0 0 auto}
 .sec-title h2:before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:5px;background:var(--teal);border-radius:3px}
 .sec-title p{color:var(--muted);font-size:14px}
 .more{font-size:13px;font-weight:600;color:var(--navy);border-bottom:2px solid var(--teal)}
@@ -218,6 +218,7 @@ footer p{margin-bottom:4px}
   .welcome h1{font-size:30px}.profile .rf li{white-space:normal}
 }
 @media (max-width:600px){
+  .sec-title h2{font-size:clamp(20px,6.6vw,26px)}
   .brand .name{display:none}.brand .logo{height:40px}
   .profile{grid-template-columns:1fr;justify-items:center;text-align:center}.profile .photo{width:150px;height:190px}.profile dl{text-align:left}.plinks{justify-content:center}
   .cards,.people,.links,.stats{grid-template-columns:1fr}

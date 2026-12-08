@@ -30,6 +30,7 @@ data/        # (예정) members.json, publications.json 등 데이터 분리 시
 
 ## 페이지 구조 (섹션 id)
 `#home`(히어로: 교수 프로필 카드 + Welcome) → Introduction 3단 카드 → `#news`(Recent News 3건) → `#research`(Overview + Research Topics 4개 + 통계 3개: SCIE·특허·학부연구생) → `#projects`(Ongoing/Past) → `#people`(히어로와 같은 교수 프로필 카드 `.profile.people-prof`(id=professor) + 학력·경력·수상 `.prof-grid` → `#members` = Graduate Researchers(대학원생, 현재는 모집 안내 `.recruit` 박스만) → Members·학부연구생 카드 → `#alumni`) → `#publication`(Journal / Conference / Patent 탭) → `#gallery` → `#joinus` → `#contact`(footer). (Links·Lab Facility 섹션은 사용자 요청으로 삭제)
+- 섹션 제목(`.sec-title h2`)은 줄바꿈 금지(`white-space:nowrap`, 사용자 요청 2026-12-09). 600px 이하에서는 `clamp(20px,6.6vw,26px)`로 글씨를 줄여 한 줄에 맞춤. 두 단어 이상 제목을 새로 만들 때도 320px 폭에서 한 줄인지 확인.
 - 섹션 배경은 흰색/`.alt`(회색)를 번갈아 사용. 새 섹션을 끼워 넣으면 이후 섹션의 `alt` 클래스를 다시 맞출 것.
 - 헤더 브랜드(`.brand`)는 링크가 아님(사용자 요청). 로고 옆 두 줄 문구는 600px 이하에서 숨김. 데스크톱 메뉴는 1100px 이하에서 햄버거로 전환.
 
